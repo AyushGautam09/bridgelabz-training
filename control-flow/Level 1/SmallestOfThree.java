@@ -1,0 +1,17 @@
+import java.util.Scanner;
+
+public class SmallestOfThree {
+    public static void main(String[] args) {
+        Scanner scanner = new Scanner(System.in);
+
+        System.out.print("Enter first number: ");
+        double number1 = scanner.nextDouble();
+        System.out.print("Enter second number: ");
+        double number2 = scanner.nextDouble();
+        System.out.print("Enter third number: ");
+        double number3 = scanner.nextDouble();
+        boolean isFirstSmallest = (number1 <= number2 && number1 <= number3);
+        System.out.println("Is the first number the smallest? " + isFirstSmallest);
+
+    }
+}
